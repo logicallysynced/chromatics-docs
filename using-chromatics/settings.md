@@ -212,6 +212,8 @@ If no devices are discovered, or you save without picking any, the Yeelight togg
 
 **Music Mode** is enabled automatically on every bulb that supports it. Music Mode opens a TCP connection from the bulb back to Chromatics, which removes the bulb's normal cap of 60 commands per minute and lets fast-changing effects (Vegas mode, weather animations) track in real time. If your firewall blocks inbound TCP from the bulb, Chromatics falls back to the slower outbound channel automatically.
 
+When you disable Yeelight or close the app, every light goes back to the colour and on/off state it had before Chromatics took over.
+
 ### Nanoleaf (Beta)
 
 Enabling **Nanoleaf** opens a pairing dialog. Chromatics talks to Nanoleaf controllers over the **Nanoleaf OpenAPI** on your LAN - no Nanoleaf cloud account and no extra software. It supports the panel family (Shapes, Canvas, Elements, Lines, and the original Light Panels / Aurora) and other controllers that speak the OpenAPI. Essentials bulbs and lightstrips are not supported - they use a different protocol.

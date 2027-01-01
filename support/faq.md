@@ -112,6 +112,14 @@ Translation: if your bedside lamp was a warm 2700K white before Chromatics took 
 
 <details>
 
+<summary>What happens if a smart light is off or loses power?</summary>
+
+Chromatics looks for it again about every 30 seconds while it's running. Once the light has power and is back on your network, it gets its Chromatics colour again. This works for LIFX, Hue, Yeelight and Nanoleaf, and you don't need to turn the provider off and on.
+
+</details>
+
+<details>
+
 <summary>What happens to my Hue bulbs when I close Chromatics?</summary>
 
 The same thing as LIFX. Chromatics records each bulb's colour and on/off state the moment it starts controlling it, and restores that state when it releases the bulb. "Releasing" covers three cases: disabling Hue in **Settings → Device Providers**, disabling an individual bulb on the **Mappings** tab, or closing the app.
