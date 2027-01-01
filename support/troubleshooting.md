@@ -151,7 +151,7 @@ Chromatics captures the scene the controller was showing when it took over and r
 
 <summary>My Alienware lighting isn't responding</summary>
 
-1. **Quit Alienware Command Center first.** AWCC holds the AlienFX HID interface exclusively. While it's running, Chromatics can't open your AlienFX hardware. Right-click the AWCC icon in the system tray, choose **Exit**, then re-enable the Alienware provider in **Settings → Device Providers**. The Console will tell you specifically when AWCC is the blocker.
+1. **Quit Alienware Command Center first.** AWCC holds the AlienFX HID interface exclusively. While it's running, Chromatics can't open your AlienFX hardware. Right-click the AWCC icon in the system tray, and choose **Exit**. Chromatics picks your hardware up within a minute. The Console will tell you specifically when AWCC is the blocker.
 2. **Check what hardware Chromatics detected.** Chromatics supports three flavours of AlienFX hardware: zone-based chassis (Aurora R7-R14 desktops, m15 / m17 / x15 / x17 zone laptops, Dell G7/G5), per-key notebook keyboards (Area51m-R2, m15R3 onwards, m17R3), and per-key external keyboards (AW510K, AW920K, AW768, AW410K). The Console logs which dialect Chromatics picked for each device on enable.
 3. **Per-key keyboards can light the wrong physical keys.** Alienware doesn't publish a per-board key-index map for AW510K / AW920K-class boards. Chromatics ships a default ANSI 104 layout that matches most matrix-scan orders, but the firmware on your specific keyboard can enumerate keys in a different order. Open the [Mappings](../using-chromatics/mappings.md) tab and drag the keys into their correct physical positions. The mapping persists across restarts.
 4. **Other AlienFX tools can hold the device too.** AlienFX Tools (T-Troll), the legacy AlienFX Editor, and any third-party AlienFX scripting tools all open the same HID interface exclusively. Close any of them before enabling the Chromatics provider.
@@ -347,7 +347,7 @@ Every Redragon mouse on this protocol exposes one addressable colour zone. The l
 1. **Is EVision enabled?** Check **Settings → Device Providers → EVision (Beta)**. You can plug the device in at any time while Chromatics is running.
 2. **Close OpenRGB and the vendor utility before enabling.** Glorious Core, the Redragon utility, and any other lighting software hold the HID interface exclusively while running. Chromatics can't share the interface with them.
 3. **Check the model is supported.** Chromatics covers the 13 keyboards listed in the [Settings page](../using-chromatics/settings.md#evision-beta). The Redragon K530 Draconic Pro and K568 Dark Avenger are NOT in the list - their PIDs are not in OpenRGB's detection table and we cannot add them safely without confirmed hardware.
-4. **Check the Console.** The `[EVision] Discovery resolved N candidate(s):` line at the end of the scan lists every detected keyboard with its USB device path. If your keyboard's VID is `0x0C45` or `0x320F` but it isn't on that list, the PID does not match any entry in the supported table.
+4. **Check the Console.** Chromatics writes an `[EVision] Opened` line with the USB IDs for each keyboard it uses. If your keyboard's VID is `0x0C45` or `0x320F` but it has no such line, the PID does not match any entry in the supported table or another app is using the keyboard.
 
 </details>
 
