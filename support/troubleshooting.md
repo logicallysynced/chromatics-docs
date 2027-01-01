@@ -151,7 +151,7 @@ Chromatics captures the scene the controller was showing when it took over and r
 
 <summary>My Alienware lighting isn't responding</summary>
 
-1. **Quit Alienware Command Center first.** AWCC holds the AlienFX HID interface exclusively. While it's running, Chromatics can't open your AlienFX hardware. Right-click the AWCC icon in the system tray, and choose **Exit**. Chromatics picks your hardware up within a minute. The Console will tell you specifically when AWCC is the blocker.
+1. **Quit Alienware Command Center first.** AWCC holds the AlienFX HID interface exclusively. While it's running, Chromatics can't open your AlienFX hardware. Right-click the AWCC icon in the system tray, and choose **Exit**. Chromatics picks your hardware up within about 30 seconds. The Console will tell you specifically when AWCC is the blocker.
 2. **Check what hardware Chromatics detected.** Chromatics supports three flavours of AlienFX hardware: zone-based chassis (Aurora R7-R14 desktops, m15 / m17 / x15 / x17 zone laptops, Dell G7/G5), per-key notebook keyboards (Area51m-R2, m15R3 onwards, m17R3), and per-key external keyboards (AW510K, AW920K, AW768, AW410K). The Console logs which dialect Chromatics picked for each device on enable.
 3. **Per-key keyboards can light the wrong physical keys.** Alienware doesn't publish a per-board key-index map for AW510K / AW920K-class boards. Chromatics ships a default ANSI 104 layout that matches most matrix-scan orders, but the firmware on your specific keyboard can enumerate keys in a different order. Open the [Mappings](../using-chromatics/mappings.md) tab and drag the keys into their correct physical positions. The mapping persists across restarts.
 4. **Other AlienFX tools can hold the device too.** AlienFX Tools (T-Troll), the legacy AlienFX Editor, and any third-party AlienFX scripting tools all open the same HID interface exclusively. Close any of them before enabling the Chromatics provider.
@@ -184,7 +184,7 @@ If you'd rather Dynamic Lighting take exclusive control of a specific device, di
 
 <summary>Dynamic Lighting devices flicker when both the vendor provider and Dynamic Lighting are enabled</summary>
 
-Both providers are writing to the same physical device every frame. Open **Settings → Advanced**, turn off **Allow Dynamic Lighting to control devices already covered by another Chromatics provider**, and wait up to a minute. Dynamic Lighting lets go of those devices and the vendor provider keeps control of them.
+Both providers are writing to the same physical device every frame. Open **Settings → Advanced**, turn off **Allow Dynamic Lighting to control devices already covered by another Chromatics provider**. Dynamic Lighting lets go of those devices right away and the vendor provider keeps control of them.
 
 </details>
 
