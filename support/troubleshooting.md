@@ -174,7 +174,7 @@ Chromatics captures the scene the controller was showing when it took over and r
 
 <summary>My Razer / Logitech device shows under Dynamic Lighting in Windows but not in Chromatics</summary>
 
-Open **Settings → Advanced** and check the **Allow Dynamic Lighting to control devices already covered by another Chromatics provider** toggle. When it's off (the conservative mode), Chromatics deliberately hides Dynamic Lighting entries for any device whose vendor provider (Razer, Logitech, ASUS, MSI, SteelSeries) is enabled, so the two providers don't fight for the same hardware. Turn the toggle back on if you want Dynamic Lighting to also adopt those devices.
+Open **Settings → Advanced** and check the **Allow Dynamic Lighting to control devices already covered by another Chromatics provider** toggle. When it's off (the default), Chromatics deliberately hides Dynamic Lighting entries for any device whose vendor provider (Razer, Logitech, ASUS, MSI, SteelSeries) is enabled, so the two providers don't fight for the same hardware. Turn the toggle on if you want Dynamic Lighting to also adopt those devices.
 
 If you'd rather Dynamic Lighting take exclusive control of a specific device, disable that device's vendor provider in **Settings → Device Providers** instead.
 
@@ -184,7 +184,7 @@ If you'd rather Dynamic Lighting take exclusive control of a specific device, di
 
 <summary>Dynamic Lighting devices flicker when both the vendor provider and Dynamic Lighting are enabled</summary>
 
-Both providers are writing to the same physical device every frame. Open **Settings → Advanced**, turn off **Allow Dynamic Lighting to control devices already covered by another Chromatics provider**, then restart Chromatics. Dynamic Lighting will silently skip overlapping devices and the vendor SDK keeps exclusive control of them.
+Both providers are writing to the same physical device every frame. Open **Settings → Advanced**, turn off **Allow Dynamic Lighting to control devices already covered by another Chromatics provider**, and wait up to a minute. Dynamic Lighting lets go of those devices and the vendor provider keeps control of them.
 
 </details>
 
