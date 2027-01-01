@@ -55,6 +55,18 @@ While Chromatics is waiting for the game, it drops your devices to an idle refre
 
 **Default:** Enabled.
 
+### Let other lighting apps control your devices while FFXIV is not running
+
+When on, Chromatics gives your devices back 10 seconds after it loses the game, or 10 seconds after it starts without one. Your vendor apps and Windows can then light them as if Chromatics were closed. Chromatics takes the devices back when it attaches to FFXIV.
+
+While your devices are with their own apps:
+
+* The startup animation does not play on them.
+* Opening the **Mappings** tab takes them back, so you can see, preview and edit your layers. They go back 10 seconds after you leave the tab, minimise the window or close it to the tray.
+* Some devices keep the last colour Chromatics sent until their own app changes it.
+
+**Default:** Disabled.
+
 ## Appearance and Language
 
 ### Theme
