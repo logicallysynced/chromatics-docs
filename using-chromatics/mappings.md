@@ -57,7 +57,7 @@ Useful when you want, say, raid effects roaring across your keyboard but not you
 
 <table><thead><tr><th width="95"></th><th></th></tr></thead><tbody>
 <tr><td><strong>M</strong></td><td><strong>Virtual Device</strong><br>An on-screen representation of a non-keyboard device (such as a mouse, mousepad, or light strip). Click buttons or zones to include them in the layer you're editing. When the layout is unlocked, you can also drag buttons to rearrange them - useful for position-based effects.</td></tr>
-<tr><td><strong>N</strong></td><td><strong>Reset Layout</strong><br>For non-keyboard devices only. Resets the positions of all buttons back to their default grid layout.</td></tr>
+<tr><td><strong>N</strong></td><td><strong>Reset Layout</strong><br>For non-keyboard devices only. Moves all buttons back to their default positions. These follow the device's real lights if it reports where they are, and a grid if it doesn't.</td></tr>
 <tr><td><strong>O</strong></td><td><strong>Lock Layout</strong><br>Locks or unlocks the virtual device so you can drag buttons into custom positions. Useful for position-based effects that rely on 2D coordinates.</td></tr>
 <tr><td><strong>P</strong></td><td><strong>Device Brightness</strong><br>Controls the brightness of this device independently of the <a href="settings.md#global-brightness">Global Brightness</a> setting.</td></tr>
 <tr><td><strong>Q</strong></td><td><strong>Edit Layer</strong><br>Switch into edit mode for this layer so you can choose which keys or LEDs it covers.</td></tr>
@@ -125,6 +125,8 @@ Chromatics supports **QWERTY**, **QWERTZ**, and **AZERTY** keyboards. The layout
 {% hint style="info" %}
 If you use a layout other than the one set here, your physical keys will light up in unexpected positions. Switch to the matching layout in Settings and Chromatics will realign everything.
 {% endhint %}
+
+The keyboard is drawn in the US (ANSI) or European (ISO) shape. If yours is drawn in the wrong shape, change it with [Keyboard Shape](settings.md#keyboard-shape) in Settings.
 
 ## Tips for building your first setup
 

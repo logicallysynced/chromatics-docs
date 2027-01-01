@@ -87,6 +87,18 @@ Changing this setting remaps your existing layer key assignments automatically s
 
 **Default:** QWERTY.
 
+### Keyboard Shape
+
+Sets the shape of the keyboard drawn in the Mappings tab. This doesn't change your layers.
+
+* **Automatic** uses the shape your keyboard reports. If it doesn't report one, QWERTZ and AZERTY keyboards are drawn as European (ISO) and QWERTY keyboards as US (ANSI).
+* **US (ANSI)** has a wide Enter key.
+* **European (ISO)** has a tall Enter key, an extra key beside it and another next to the left Shift.
+
+If you have a UK keyboard and it's drawn in the US shape, choose **European (ISO)**.
+
+**Default:** Automatic.
+
 ### Global Brightness
 
 A master brightness slider that scales every device's output from 0% (off) to 100% (full brightness). Use this to keep Chromatics subtle without editing every palette colour.
