@@ -77,6 +77,8 @@ Pick **Light**, **Dark**, or **System** (follows your Windows theme). The change
 
 Chromatics is localised into several languages. Choose yours from the drop-down - the interface text updates immediately.
 
+Chromatics does not work with the Chinese or Korean version of FFXIV. You can use Chromatics in either language with the international version of the game.
+
 ### Keyboard Layout
 
 Tells Chromatics which physical layout your keyboard uses so key positions are correct. Options are **QWERTY**, **QWERTZ**, and **AZERTY**.
