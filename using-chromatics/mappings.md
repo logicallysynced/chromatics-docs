@@ -30,7 +30,7 @@ You can stack as many dynamic layers as you want, reorder them, and enable or di
 
 The **Effect Layer** sits at the very top of the stack and covers the whole device. Quick flashes - such as the Duty Finder Bell and Damage Flash - use this layer so they show above everything else. Like the base layer, each device has exactly one effect layer and it cannot be moved or removed.
 
-The **enable toggle** on the Effect Layer row is also a **per-device master switch for everything on the [Effects](effects.md) tab**. Turn it off for a device and that device stops playing raid effects, the duty-finder bell, the damage flash, the cutscene animation, vegas mode, the startup and title-screen animations, and any reactive-weather animation overlays. The base layer (static colours, job class colours, weather colour, screen capture) and your dynamic layers (HP, target, keybinds, etc.) keep running normally on that device.
+The **enable toggle** on the Effect Layer row is also a **per-device master switch for everything on the [Effects](effects.md) tab**. Turn it off for a device and that device stops playing raid effects, the duty-finder bell, the damage flash, the cutscene animation, vegas mode, the startup and title-screen animations, and any reactive-weather animation overlays. The base layer (static colours, job class colours, weather colour, screen capture) and your dynamic layers (HP, target, keybinds, etc.) keep running normally on that device. An animation that is playing when you turn the toggle off stops at once.
 
 Useful when you want, say, raid effects roaring across your keyboard but not your light strips behind the monitor - turn the Effect Layer off on the strips and they'll keep painting your base colours during the fight.
 
@@ -39,7 +39,7 @@ Useful when you want, say, raid effects roaring across your keyboard but not you
 <figure><img src="../.gitbook/assets/Chromatics4_MappingScreenLight1_notated.png" alt=""><figcaption></figcaption></figure>
 
 <table><thead><tr><th width="95"></th><th></th></tr></thead><tbody>
-<tr><td><strong>A</strong></td><td><strong>Device Selection</strong><br>Choose which device you're editing. Every device has its own independent stack of layers.</td></tr>
+<tr><td><strong>A</strong></td><td><strong>Device Selection</strong><br>Choose which device you're editing. Every device has its own independent stack of layers. A device that is unplugged stays in the list, marked "(not connected)".</td></tr>
 <tr><td><strong>B</strong></td><td><strong>Preview Layers</strong><br>Preview your current layer setup on the selected device without needing the game to be running.</td></tr>
 <tr><td><strong>C</strong></td><td><strong>Toggle Device</strong><br>Enable or disable lighting output to this device entirely. The setting persists across restarts. For Hue and LIFX bulbs, disabling here returns the bulb to the colour and on/off state it had before Chromatics took over.</td></tr>
 <tr><td><strong>D</strong></td><td><strong>Import Layers</strong><br>Load a layer file from your PC. This replaces your current layer setup for every device. Chromatics 3 files (<code>.chromatics3</code>) are also accepted.</td></tr>
@@ -68,7 +68,14 @@ Useful when you want, say, raid effects roaring across your keyboard but not you
 <tr><td><strong>V</strong></td><td><strong>Undo</strong><br>While editing a layer, reverts your most recent key selection change.</td></tr>
 <tr><td><strong>W</strong></td><td><strong>Layer Mode</strong><br>Some layer types support different display modes - typically <em>Interpolate</em> or <em>Fade</em>. See <a href="#layer-modes">Layer modes</a> below.</td></tr>
 <tr><td><strong>X</strong></td><td><strong>Enable Bleeding</strong><br>Controls what happens when the layer has nothing to display. With bleeding <em>off</em>, empty areas are filled with the layer's negative colour (usually black). With bleeding <em>on</em>, empty areas become transparent so the layer below shows through. See <a href="#layer-bleeding">Layer bleeding</a> below.</td></tr>
+<tr><td><strong>Y</strong></td><td><strong>Copy Layers</strong><br>Copies every layer from one device to another. See <a href="#copying-layers-between-devices">Copying layers between devices</a> below.</td></tr>
 </tbody></table>
+
+## Unplugging devices
+
+You can unplug a device and plug it back in while Chromatics is running. Its lights come back with the same layers, brightness and key positions, even if you own two of the same model.
+
+Layers stay saved for devices that aren't connected. If Chromatics can't tell which device some saved layers belong to, it asks you once. You can change your answer later with [Match devices](settings.md#match-devices).
 
 ## Copying layers between devices
 

@@ -53,8 +53,10 @@ Check the Console tab. You should see a message indicating Chromatics has connec
 
 1. **Make sure the vendor software is installed and running.** Razer Synapse, Corsair iCUE, Logitech G HUB, etc. need to be active for Chromatics to talk to that vendor's lighting.
 2. **Make sure the provider is enabled.** Check **Settings → Device Providers** - the tile for your vendor should be turned on.
-3. **Restart Chromatics.** Device changes in the Device Providers section take effect on restart.
+3. **Unplug the device and plug it back in.** Chromatics picks it up without a restart.
 4. **Check the Console.** The Console will tell you which providers loaded and which devices it picked up.
+
+If the device is there but its layers are missing, open **Settings → Advanced → Match devices**.
 
 If your device still isn't detected, confirm it's supported by checking the [RGB.NET device list](https://github.com/DarthAffe/RGB.NET).
 
@@ -164,6 +166,7 @@ Chromatics captures the scene the controller was showing when it took over and r
 2. **Update Windows.** Windows Dynamic Lighting needs Windows 11 23H2 or later. Earlier builds either don't expose the LampArray API at all or expose a stub that returns no devices.
 3. **Update device firmware.** Some OEMs shipped Dynamic Lighting support via firmware updates rather than out-of-the-box. If your Razer / Logitech / ASUS / etc. device works in its vendor app but isn't listed in Windows' Dynamic Lighting page, check the vendor's site for a firmware update.
 4. **Check the Chromatics Console.** When the Dynamic Lighting provider enumerates devices, it logs each adopted device by name. It also logs every device it skipped, and why - usually because the conservative conflict-handling option in **Settings → Advanced** is on and a vendor provider already owns that device.
+5. **Check which app controls the lights.** Windows gives Dynamic Lighting devices to one app at a time. If the Console says Windows gave your lights to another app, move Chromatics to the top of **Settings → Personalization → Dynamic Lighting → Background light control**.
 
 </details>
 
@@ -195,7 +198,7 @@ Logitech G HUB ships with two features that quietly hijack RGB control away from
 2. **Disable Lightsync Windows Settings.** G HUB applies a Windows-wide accent-colour synchronisation by default that can fight Chromatics for control. In **G HUB → Settings → Lightsync**, turn off **Sync with Windows accent colour** (and any other Windows-driven Lightsync option) for every device.
 3. **Restart G HUB and Chromatics** after either change. G HUB's lighting service caches profiles and won't release them until it's restarted.
 
-Leave G HUB itself running. Chromatics talks to your Logitech devices through G HUB's SDK; if G HUB isn't running, Logitech devices won't be detected at all.
+Leave G HUB itself running. Chromatics talks to your Logitech devices through G HUB's SDK. If G HUB isn't running, Chromatics waits and connects when you start it.
 
 </details>
 

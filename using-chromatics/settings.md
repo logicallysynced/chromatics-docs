@@ -107,8 +107,10 @@ Supported providers:
 * Redragon (Beta) - Redragon RGB mice on the OpenRGB HID protocol family.
 * EVision (Beta) - Glorious, Redragon, and other keyboards on the Sonix VS11K28A firmware family.
 
+You don't need to restart Chromatics after turning a provider on or off.
+
 {% hint style="info" %}
-We recommend restarting Chromatics after enabling new device providers.
+If the vendor's app isn't running yet, leave the tile on. Chromatics connects by itself when you start iCUE, G HUB, the OpenRGB server or another vendor app.
 {% endhint %}
 
 ### Philips Hue pairing and adoption
@@ -343,6 +345,10 @@ Lets Chromatics send anonymous crash reports to help us catch and fix bugs faste
 
 Runs an update check immediately. If a new version is available, Chromatics will download and install it.
 
+### Match devices
+
+Saved layers belong to a device. If you change a device and Chromatics can't tell which one the old layers belong to, it opens the **Match your devices** window once and lets you choose. Click **Match devices** to open that window again. It tells you when there is nothing to match.
+
 ### Reset Chromatics
 
 Resets Chromatics back to defaults. All of your config files in `%AppData%\Chromatics\` are removed. You'll need to restart Chromatics afterwards and go through the First Run wizard again. Consider [exporting your layers and palettes](mappings.md) first if you'd like to keep them.
@@ -354,10 +360,10 @@ Bundles your diagnostic data into a single ZIP at a location of your choosing. A
 The ZIP contains:
 
 * The current Console tab as `console.log`, plus the rotating `verbose.log` from `%AppData%\Chromatics\`.
-* `system-info.txt` - Chromatics version, OS, .NET runtime, architecture, install kind, install / config folder paths, your Windows machine name, and your Windows username.
-* A `config/` folder with copies of your `layers`, `palette`, `effects`, and `settings` `.chromatics4` files (plus any legacy `.chromatics3` files).
+* `system-info.txt` - Chromatics version, OS, .NET runtime, architecture, install kind and install / config folder paths.
+* A `config/` folder with copies of your `layers`, `palette`, `effects`, `settings`, and `devices` `.chromatics4` files (plus any legacy `.chromatics3` files).
 
-The `settings.chromatics4` file includes any Philips Hue bridge IP and bridge key, and your LIFX and Yeelight adopted-device lists. Chromatics never sends this ZIP automatically; you choose where to save it and who to share it with. See the [Privacy Policy](../privacy.md#diagnostic-log-bundles-you-choose-to-share) for the full breakdown.
+Chromatics removes your Hue bridge key, Nanoleaf keys, device serial numbers and Windows user folder before it saves the ZIP. The `settings.chromatics4` file still includes your Hue bridge IP and your adopted smart lights. Chromatics never sends this ZIP automatically; you choose where to save it and who to share it with. See the [Privacy Policy](../privacy.md#diagnostic-log-bundles-you-choose-to-share) for the full breakdown.
 
 ## Where are the old "Advanced Settings"?
 

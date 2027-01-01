@@ -19,6 +19,8 @@ The **Console** tab is the first thing Chromatics opens to, and it gives you a l
 
 You can scroll through the log while Chromatics is running. New entries are added at the bottom as they happen.
 
+Chromatics also tells you here when a device is unplugged or comes back, and when Windows gives your Dynamic Lighting devices to another app. Lines that start with `[RGB.NET]` come from the library that talks to your devices.
+
 ## When to check the Console
 
 Most of the time you don't need to look at the Console. But it's the first place to check if:

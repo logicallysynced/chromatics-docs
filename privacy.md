@@ -78,10 +78,10 @@ The ZIP contains everything we need to reproduce most problems:
 
 * `console.log` - the full text of your current Console tab.
 * `verbose.log` (and `verbose.log.old` if present) - the rotating verbose log from `%AppData%\Chromatics\`.
-* `system-info.txt` - capture timestamp, Chromatics version, your OS version and .NET runtime version, the process architecture, the install kind (Installer or Portable), the install / config folder paths, and your **Windows machine name** and **Windows username**.
-* `config/` - copies of all your `*.chromatics4` files (and any legacy `*.chromatics3` files): `layers`, `palette`, `effects`, and `settings`. The `settings` file contains any **Philips Hue bridge IP and bridge key**, plus your **LIFX and Yeelight adopted-device lists** (MAC addresses, IPs, and labels).
+* `system-info.txt` - capture timestamp, Chromatics version, your OS version and .NET runtime version, the process architecture, the install kind (Installer or Portable), and the install / config folder paths.
+* `config/` - copies of all your `*.chromatics4` files (and any legacy `*.chromatics3` files): `layers`, `palette`, `effects`, `settings`, and `devices`. The `settings` file contains any **Philips Hue bridge IP**, plus your **LIFX and Yeelight adopted-device lists** (MAC addresses, IPs, and labels).
 
-Because the bundle includes your machine and username and any Hue bridge key, take a quick look before sharing if any of those details concern you. The ZIP is a plain archive - you can open it with any unzip tool to inspect or remove files before passing it on. The same data otherwise stays on your PC; Chromatics never sends it anywhere on its own.
+Chromatics removes your Hue bridge key, Nanoleaf keys, device serial numbers and Windows user folder before it saves the ZIP. Local IP addresses and the names of your smart lights stay in, so take a quick look before sharing if those concern you. The ZIP is a plain archive - you can open it with any unzip tool to inspect or remove files before passing it on. The same data otherwise stays on your PC; Chromatics never sends it anywhere on its own.
 
 ## Controlling your data
 
