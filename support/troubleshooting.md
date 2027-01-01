@@ -66,7 +66,7 @@ If your device still isn't detected, confirm it's supported by checking the [RGB
 
 <summary>My PlayStation controller isn't lighting up</summary>
 
-1. **Is PlayStation enabled?** Check **Settings → Device Providers → PlayStation**. If you've just enabled it, restart Chromatics.
+1. **Is PlayStation enabled?** Check **Settings → Device Providers → PlayStation**. You can connect the controller at any time while Chromatics is running.
 2. **Is anything else holding the controller?** Tools like **Steam Input**, **DS4Windows**, and **reWASD** can claim the controller in **exclusive mode**. While they have the device, Chromatics can't open it. Close the other tool, or disable its exclusive mode, then restart Chromatics.
 3. **Try the other connection.** USB and Bluetooth are both supported. If one isn't being recognised, swap to the other to rule out a stuck connection.
 4. **Check the Console.** Chromatics logs whether each controller was opened or rejected, and why.
@@ -206,10 +206,10 @@ Leave G HUB itself running. Chromatics talks to your Logitech devices through G 
 
 <summary>My QMK keyboard isn't detected</summary>
 
-1. **Is QMK enabled?** Check **Settings → Device Providers → QMK (Beta)**. If you've just enabled it, restart Chromatics so the device scan re-runs.
+1. **Is QMK enabled?** Check **Settings → Device Providers → QMK (Beta)**. You can plug the device in at any time while Chromatics is running.
 2. **Close VIA, Vial, and OpenRGB before enabling.** All three open the Raw HID interface in exclusive mode while they're running. Chromatics can't share the interface with them. Exit those apps from their tray icons, then re-toggle the QMK provider.
 3. **Confirm the firmware exposes Raw HID.** VIA-compatible QMK builds ship with Raw HID on by default. Firmware compiled without `RAW_ENABLE = yes` in `rules.mk` won't expose the interface and Chromatics can't talk to it.
-4. **Check the Console.** Chromatics logs every HID device on the USB bus, which ones expose the Raw HID interface, and which responded to the handshake. The `[QMK] Discovery done:` line at the end of the scan summarises the breakdown by count.
+4. **Check the Console.** Lines that start with `[QMK]` name each keyboard Chromatics couldn't open or that didn't answer, and say why.
 
 </details>
 
@@ -217,7 +217,7 @@ Leave G HUB itself running. Chromatics talks to your Logitech devices through G 
 
 <summary>My QMK keyboard shows one colour at a time instead of per-key</summary>
 
-Stock QMK firmware works this way. The VIA protocol that ships with VIA-compatible QMK builds only exposes one RGB matrix base colour for the whole device, so the keyboard acts as a single zone. Chromatics's keyboard layers still paint normally - the device renders them as one colour.
+Stock QMK firmware works this way. The VIA protocol that ships with VIA-compatible QMK builds only exposes one RGB matrix base colour for the whole device, so the keyboard acts as a single zone. Chromatics's keyboard layers still paint normally - the device renders them as one colour. When you close Chromatics or turn the keyboard off in the **Mappings** tab, its own effect comes back.
 
 Per-LED control needs the **OpenRGB-QMK firmware module** compiled into your QMK build. It's a third-party add-on, not part of stock QMK; you compile it into a custom QMK firmware image and flash that onto your device yourself. Once flashed, Chromatics's handshake detects the module on the next launch and switches the device to per-LED direct mode.
 
@@ -309,7 +309,7 @@ If you've flashed OpenRGB-QMK and the wrong physical keys light up, Chromatics s
 
 <summary>My Redragon mouse isn't detected</summary>
 
-1. **Is Redragon enabled?** Check **Settings → Device Providers → Redragon (Beta)**. If you've just enabled it, restart Chromatics so the device scan re-runs.
+1. **Is Redragon enabled?** Check **Settings → Device Providers → Redragon (Beta)**. You can plug the device in at any time while Chromatics is running.
 2. **Close OpenRGB, Razer Synapse, or the Redragon utility before enabling.** All three open the HID interface in exclusive mode while running. Chromatics can't share the interface with them.
 3. **Plug the mouse in directly.** Some USB hubs strip the vendor-defined HID interfaces Chromatics needs. Try a direct port on your PC.
 4. **Check the model is supported.** Chromatics covers the 13 mice listed in the [Settings page](../using-chromatics/settings.md#redragon-beta). Other Redragon mice use different protocols and are not handled by this provider.
@@ -344,7 +344,7 @@ Every Redragon mouse on this protocol exposes one addressable colour zone. The l
 
 <summary>My EVision-family keyboard isn't detected</summary>
 
-1. **Is EVision enabled?** Check **Settings → Device Providers → EVision (Beta)**. If you've just enabled it, restart Chromatics so the device scan re-runs.
+1. **Is EVision enabled?** Check **Settings → Device Providers → EVision (Beta)**. You can plug the device in at any time while Chromatics is running.
 2. **Close OpenRGB and the vendor utility before enabling.** Glorious Core, the Redragon utility, and any other lighting software hold the HID interface exclusively while running. Chromatics can't share the interface with them.
 3. **Check the model is supported.** Chromatics covers the 13 keyboards listed in the [Settings page](../using-chromatics/settings.md#evision-beta). The Redragon K530 Draconic Pro and K568 Dark Avenger are NOT in the list - their PIDs are not in OpenRGB's detection table and we cannot add them safely without confirmed hardware.
 4. **Check the Console.** The `[EVision] Discovery resolved N candidate(s):` line at the end of the scan lists every detected keyboard with its USB device path. If your keyboard's VID is `0x0C45` or `0x320F` but it isn't on that list, the PID does not match any entry in the supported table.
@@ -390,8 +390,6 @@ Open the [Mappings](../using-chromatics/mappings.md) tab and drag each LED into 
 * The layer type matches what you expect (column **I**).
 * The layer has keys assigned (the layer editor, columns **O**-**R**).
 * A higher-up layer isn't painting over it - toggle layers off one at a time to narrow it down.
-
-**Restart if you changed providers.** If you enabled or disabled device providers recently, restart Chromatics for the change to take effect.
 
 </details>
 
