@@ -38,6 +38,8 @@ Chromatics 4 updates itself automatically. On startup, it checks for new release
 
 When a new version is available you'll see a prompt to install it. Once you accept, Chromatics downloads the update, applies it in the background, and restarts cleanly. Your settings, layers, and palettes are untouched.
 
+If Chromatics started minimised to the tray, Windows shows a notification instead. Click it to open Chromatics and install the update.
+
 Automatic update checks can be turned off or re-enabled at any time:
 
 * **Settings → General → Check for updates on startup**
@@ -60,4 +62,4 @@ You can also trigger an update check yourself any time:
 
 ### Portable users
 
-If you use the portable ZIP version, you can still use in-app auto-updates. If you prefer to do it by hand, download the newest ZIP and extract it over your existing folder. Your settings live in `%AppData%\Chromatics\`, so they won't be affected.
+The portable ZIP version doesn't check for updates. To update it, download the newest ZIP and extract it over your existing folder. Your settings live in `%AppData%\Chromatics\`, so they won't be affected.
