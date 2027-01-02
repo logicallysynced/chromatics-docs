@@ -82,6 +82,8 @@ Your controller's input keeps working in games either way. Chromatics only write
 1. **Same network?** Auto-discovery uses Hue's discovery service to find bridges on your local network. Your PC and the bridge need to be on the same network for it to work.
 2. **Type the IP in by hand.** If auto-discovery doesn't find the bridge, the dialog has a manual entry field. Find the bridge's IP in the Hue app (Settings → My Hue System → tap your bridge) or your router's device list, and paste it in.
 3. **Press the button before clicking Submit.** Pairing only succeeds within about 30 seconds of pressing the button on top of the bridge. If you miss the window, click Submit again to retry.
+4. **Did the bridge get a new address?** Chromatics looks for it again by itself, which can take about 10 minutes.
+5. **Did you remove Chromatics in the Hue app?** The Console tells you when the bridge no longer accepts Chromatics. Toggle Hue off and on in **Settings → Device Providers** to pair again.
 
 </details>
 
@@ -174,7 +176,7 @@ Chromatics captures the scene the controller was showing when it took over and r
 
 <summary>My Razer / Logitech device shows under Dynamic Lighting in Windows but not in Chromatics</summary>
 
-Open **Settings → Advanced** and check the **Dynamic Lighting: Allow control of devices already covered by another Chromatics provider** toggle. When it's off (the default), Chromatics deliberately hides Dynamic Lighting entries for any device whose vendor provider (Razer, Logitech, ASUS, MSI, SteelSeries) is enabled, so the two providers don't fight for the same hardware. Turn the toggle on if you want Dynamic Lighting to also adopt those devices.
+Open **Settings → Advanced** and check the **Dynamic Lighting: Allow control of devices already covered by another Chromatics provider** toggle. When it's off (the default), Chromatics deliberately hides Dynamic Lighting entries for any device whose vendor provider (Razer, Logitech, ASUS, MSI, SteelSeries, Alienware) is enabled, so the two providers don't fight for the same hardware. Turn the toggle on if you want Dynamic Lighting to also adopt those devices.
 
 If you'd rather Dynamic Lighting take exclusive control of a specific device, disable that device's vendor provider in **Settings → Device Providers** instead.
 
@@ -299,7 +301,7 @@ If your device has more than one physical LED and you want individual control ov
 
 VIA-only QMK keyboards use a synthetic ANSI 104 key layout because VIA doesn't expose per-LED addressing - all keys map to the firmware's single matrix colour anyway, so the layout exists only so Chromatics's keyboard effects have something to paint against. The wrong-physical-key complaint only applies to firmware with the OpenRGB-QMK module flashed, where Chromatics drives each LED individually.
 
-If you've flashed OpenRGB-QMK and the wrong physical keys light up, Chromatics ships a pre-built key layout database covering 2650 QMK boards (sourced from www.caniusevia.com keymaps). For boards outside that database, open the [Mappings](../using-chromatics/mappings.md) tab and drag each key into its correct physical position. The mapping persists across restarts.&#x20;
+If you've flashed OpenRGB-QMK and the wrong physical keys light up, the keymap in the firmware doesn't match the keycaps. Chromatics asks the keyboard which key each light belongs to. Lights without a standard key show up with a number on the [Mappings](../using-chromatics/mappings.md) tab. Turn on **Identify** there and click a key to see which light it is.&#x20;
 
 </details>
 
@@ -397,7 +399,8 @@ Open the [Mappings](../using-chromatics/mappings.md) tab and drag each LED into 
 
 <summary>The Audio Visualizer isn't reacting</summary>
 
-* It listens to the **Windows default audio output device**. Make sure that's the device playing FFXIV audio.
+* It listens to the **Windows default audio output device**. Make sure that's the device playing FFXIV audio. If you switch to another output, the visualizer follows within a few seconds.
+* Check the Console. It tells you when Chromatics can't hear what your PC is playing.
 * If you're using a voice chat app with an exclusive capture mode, switch it to a shared mode or use a different output.
 * Set a base layer to **Audio Visualizer (Beta)** on the device you want to use. Don't look for it in the Effects tab - it's a base layer, not an effect.
 

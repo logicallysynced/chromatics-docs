@@ -163,7 +163,9 @@ Chromatics remembers your bridge and adoption choices, so you won't be asked aga
 
 When Chromatics releases control - you disable Hue in Settings, disable a bulb on the Mappings tab, or close the app - each bulb returns to the colour and on/off state it had before Chromatics took over. Same behaviour as LIFX.
 
-Hue motion is also smoothed for fast-changing effects (Vegas mode, cutscenes, certain weather animations). Chromatics asks the bridge to interpolate between colour frames so bulbs without the Hue Play's hardware fade still get smoother transitions.
+Hue motion is also smoothed for fast-changing effects (Vegas mode, cutscenes, certain weather animations). Chromatics asks the bridge to interpolate between colour frames so bulbs without the Hue Play's hardware fade still get smoother transitions. A bridge accepts about 10 changes a second for all of its bulbs together, so each bulb changes less often when you add more of them.
+
+Dark colours dim the bulb. White-only bulbs can't show colours, so they only follow the brightness.
 
 ### PlayStation controllers
 
@@ -242,7 +244,7 @@ Enabling **Nanoleaf** opens a pairing dialog. Chromatics talks to Nanoleaf contr
 Each controller is one device in Chromatics, with one light per panel placed at its real position. A wall of Shapes lights up as its actual arrangement, so effects like Fire and ripples move across the panels the way they move across a keyboard.
 {% endhint %}
 
-When Chromatics takes over, it captures whatever scene the controller was showing and restores it when you disable Nanoleaf or close Chromatics.
+When Chromatics takes over, it captures whatever scene or plain colour the controller was showing and restores it when you disable Nanoleaf or close Chromatics.
 
 ### Alienware AlienFX (Beta)
 
@@ -278,7 +280,7 @@ On first enable, Chromatics shows a setup walkthrough explaining how to make Chr
 **After resetting Chromatics** (Settings → Reset), background Dynamic Lighting needs two launches to come back. The first launch after a reset re-registers Chromatics with Windows but the running process can't pick up the new identity, so background lighting stays off and only foreground writes work. Background control activates on the second launch. Foreground lighting is unaffected on either launch.
 {% endhint %}
 
-**Conflict handling.** If you have a Razer keyboard that's already controlled by the Chromatics Razer provider AND it shows up under Dynamic Lighting, both providers would otherwise race for the device every frame and the lighting could flicker. By default, Dynamic Lighting skips devices whose vendor provider is enabled, and takes them over as soon as you turn that provider off. To let Dynamic Lighting control them anyway, go to **Settings → Advanced** and turn on **Dynamic Lighting: Allow control of devices already covered by another Chromatics provider**.
+**Conflict handling.** If you have a Razer keyboard that's already controlled by the Chromatics Razer provider AND it shows up under Dynamic Lighting, both providers would otherwise race for the device every frame and the lighting could flicker. By default, Dynamic Lighting skips devices whose vendor provider (Razer, Logitech, ASUS, MSI, SteelSeries or Alienware) is enabled, and takes them over as soon as you turn that provider off. To let Dynamic Lighting control them anyway, go to **Settings → Advanced** and turn on **Dynamic Lighting: Allow control of devices already covered by another Chromatics provider**.
 
 If Windows enumerates zero Dynamic Lighting devices on enable (no compatible hardware, or every device is hidden by the conservative conflict-handling above), Chromatics flips the toggle back off and surfaces a dialog explaining what to check.
 
@@ -291,7 +293,7 @@ Chromatics drives QMK boards through one of two protocols, picked per board:
 * **OpenRGB-QMK firmware module** - if your firmware has the OpenRGB-QMK module compiled in, Chromatics gets full per-key control via direct mode.
 * **VIA** - the universal fallback. Chromatics controls the firmware's built-in RGB matrix base colour and effect mode through VIA's configuration commands.
 
-A pre-built key layout database covering 2650 QMK boards ships with Chromatics so per-key effects (Highlight, Keybind) map to the correct physical keys on boards running the OpenRGB-QMK firmware module. The database doesn't apply to VIA-only firmware - VIA's protocol can't address individual LEDs regardless of layout data, so Chromatics drives the board as a single zone. OpenRGB-QMK boards outside the bundled database fall back to Custom1..N - position them via the Mappings tab.
+On boards with the OpenRGB-QMK firmware module, Chromatics asks the keyboard which key each light belongs to, so per-key layers (Highlight, Keybinds) light the correct keys. Lights without a standard key show up as Custom1, Custom2 and so on. VIA can't address individual LEDs, so Chromatics drives those boards as a single zone.
 
 {% hint style="warning" %}
 **Close VIA, Vial, or OpenRGB before enabling.** All three open the Raw HID interface exclusively while they're running. Chromatics can't share the interface with them.
@@ -317,6 +319,8 @@ Every detected mouse adopts at toggle-on. Per-device disable lives on the Mappin
 
 {% hint style="info" %}
 **Single-zone hardware.** Every Redragon mouse on this protocol exposes one addressable colour zone - the logo and DPI underglow share one register. Chromatics paints them as a single LED on the Mappings tab.
+
+**Profiles.** Chromatics switches the mouse to its first profile. If you use another one, pick it again in the Redragon utility after you close Chromatics.
 {% endhint %}
 
 ### EVision (Beta)
