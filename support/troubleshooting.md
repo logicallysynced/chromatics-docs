@@ -443,6 +443,18 @@ Resetting deletes your current layer and palette setup. If you'd like to keep th
 
 </details>
 
+<details>
+
+<summary>My layers, colours or settings went back to default</summary>
+
+If Chromatics can't read one of its files, it starts with defaults and keeps the damaged file. The Console tab says so when this happens.
+
+1. Open `%AppData%\Chromatics\` and look for a file with `_unreadable_` and a date in its name. That is your old file.
+2. For layers, click **Import Layers** in the Mappings tab and pick the newest `backup_layers_` file in the same folder, if there is one.
+3. If you need help getting the damaged file back, send it to us on Discord.
+
+</details>
+
 ## Get help
 
 <details>

@@ -40,10 +40,10 @@ Two telemetry paths exist through Sentry to help us catch crashes and performanc
 
 When enabled, Chromatics sends:
 
-* Error-tier log lines only. Lower-priority logs stay on your PC.
-* Anonymous performance transactions and profiling samples.
+* Errors from the log, each with the ~100 log lines before it.
+* How long Chromatics takes to start.
 * Anonymous session counts, used to calculate crash-free release-health statistics.
-* Process metrics on a 60-second heartbeat: memory usage, managed heap size, CPU percentage, GC counts, thread count.
+* Process metrics every five minutes: memory usage, managed heap size, CPU percentage, GC counts, thread count.
 
 When disabled, none of the above leaves your PC. The Sentry SDK stays loaded so the post-crash dialog below can still offer you the choice to send a report when a crash happens.
 
@@ -56,9 +56,11 @@ When Chromatics crashes, a dialog appears showing the error type, a Sentry refer
 A submitted crash report contains:
 
 * The exception stack trace.
-* The ~100 most recent log lines as breadcrumbs.
+* The ~100 most recent log lines.
 * The Chromatics version, your OS version, and your .NET runtime version.
 * Any comment you typed yourself.
+
+Before anything is sent, Chromatics removes your Windows user folder, IP addresses and MAC addresses from it. Device names are left out, because smart lights often carry the names of people or rooms.
 
 ### What automatic telemetry never sends
 
