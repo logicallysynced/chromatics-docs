@@ -132,11 +132,15 @@ Some dynamic layers can display in different ways depending on the kind of devic
 
 ### Interpolate
 
-The layer spreads its values smoothly across the selected keys in order. This is ideal on keyboards and other devices with straight rows of keys - an HP bar that fills left-to-right, for example.
+The layer spreads its values smoothly across the selected keys, in the order of the numbers shown on them. This is ideal on keyboards and other devices with straight rows of keys - an HP bar that fills left-to-right, for example.
 
 ### Fade
 
 The layer fades every selected key between two colours as a single group. This works better on devices without a linear layout, such as mousepads, light strips, or Hue bulbs.
+
+### None
+
+For layers that show one colour, such as Highlight, and for Keybinds. A bar, such as HP Tracker, shows nothing in this mode.
 
 ## Keyboard layouts
 

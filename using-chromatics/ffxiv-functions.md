@@ -31,15 +31,15 @@ Dynamic layers sit between the base layer and the effect layer. You can add as m
 
 <table><thead><tr><th width="240">Layer</th><th>Description</th></tr></thead><tbody>
 <tr><td><strong>Highlight</strong></td><td>Lights the layer's selected keys with a highlight colour. Useful for marking a zone of your keyboard - your WASD cluster, for example.</td></tr>
-<tr><td><strong>Keybinds</strong></td><td>Lights each selected key based on whether the ability bound to it is available, on cooldown, or unassigned.<br><br><em>Keyboard devices only.</em></td></tr>
+<tr><td><strong>Keybinds</strong></td><td>Lights each selected key based on whether the ability bound to it is available, on cooldown, or unassigned. Sprint, Map, Teleport and other commands have their own colours in the <a href="palettes.md">Palette</a> tab.<br><br><em>Keyboard devices only.</em></td></tr>
 <tr><td><strong>Enmity Tracker</strong></td><td>Shows your current aggro / enmity level on your target.<br><br><em>Modes: Interpolate, Fade.</em></td></tr>
-<tr><td><strong>Target HP</strong></td><td>Shows your current target's HP as a bar across the selected keys.<br><br><em>Modes: Interpolate, Fade.</em></td></tr>
+<tr><td><strong>Target HP</strong></td><td>Shows your current target's HP as a bar across the selected keys. One key stays lit until the target's HP reaches zero.<br><br><em>Modes: Interpolate, Fade.</em></td></tr>
 <tr><td><strong>Target Castbar</strong></td><td>Shows your target's cast progress in real time.<br><br><em>Modes: Interpolate, Fade.</em></td></tr>
 <tr><td><strong>HP Tracker</strong></td><td>Shows your character's HP across the selected keys. Switches to the critical colour below a configurable threshold (default 20%).<br><br><em>Modes: Interpolate, Fade.</em></td></tr>
 <tr><td><strong>MP Tracker</strong></td><td>Shows your character's MP, CP, or GP depending on your job.<br><br><em>Modes: Interpolate, Fade.</em></td></tr>
-<tr><td><strong>Job Gauge A</strong></td><td>Your primary job gauge (for example, a tank's aggro stance gauge or a healer's lily gauge).<br><br><em>Modes: Interpolate, Fade.</em></td></tr>
-<tr><td><strong>Job Gauge B</strong></td><td>A secondary job gauge if the job has one.<br><br><em>Modes: Interpolate, Fade.</em></td></tr>
-<tr><td><strong>Job Gauge C</strong></td><td>A tertiary job gauge for the jobs that have three.<br><br><em>Modes: Interpolate, Fade.</em></td></tr>
+<tr><td><strong>Job Gauge A</strong></td><td>Your primary job gauge. See <a href="#job-gauges">Job gauges</a> for what each job shows.<br><br><em>Modes: Interpolate, Fade.</em></td></tr>
+<tr><td><strong>Job Gauge B</strong></td><td>A second job gauge.<br><br><em>Modes: Interpolate, Fade.</em></td></tr>
+<tr><td><strong>Job Gauge C</strong></td><td>A third job gauge for the jobs that have one.<br><br><em>Modes: Interpolate, Fade.</em></td></tr>
 <tr><td><strong>Experience Tracker</strong></td><td>Shows your current experience progress towards the next level.<br><br><em>Modes: Interpolate, Fade.</em></td></tr>
 <tr><td><strong>Battle Stance</strong></td><td>Colours the selected keys based on whether you're in combat.</td></tr>
 <tr><td><strong>Castbar</strong></td><td>Shows your own cast progress in real time.<br><br><em>Modes: Interpolate, Fade.</em></td></tr>
@@ -49,6 +49,35 @@ Dynamic layers sit between the base layer and the effect layer. You can add as m
 <tr><td><strong>Focus Target Castbar</strong></td><td>Shows your focus target's cast progress in real time. Handy for watching a boss's casts while you're targeting adds.<br><br><em>Modes: Interpolate, Fade.</em></td></tr>
 <tr><td><strong>Black</strong></td><td>Holds the selected keys at black (#000000). Useful for masking keys that a lower layer would otherwise light.</td></tr>
 </tbody></table>
+
+### Job gauges
+
+| Job | Gauge A | Gauge B | Gauge C |
+|---|---|---|---|
+| Paladin | Oath Gauge | Confiteor combo timer | Confiteor combo step |
+| Warrior | Beast Gauge | Defiance on or off | - |
+| Dark Knight | Blood Gauge | Darkside timer | Living Shadow timer |
+| Gunbreaker | Royal Guard | Cartridges | Gnashing Fang and Reign of Beasts combo step |
+| White Mage | Time to the next lily | Healing Lilies | - |
+| Scholar | Fairy Gauge | Aetherflow | - |
+| Astrologian | Card in play | Next card | Astral or Umbral draw |
+| Sage | Addersgall timer | Addersting | - |
+| Monk / Pugilist | Chakra | Fury stacks | Nadi (Monk only) |
+| Dragoon | Life of the Dragon timer | Firstminds' Focus | Firstminds' Focus |
+| Ninja | Kazematoi | Ninki Gauge | - |
+| Samurai | Kenki Gauge | Meditation | Tsubame-gaeshi ready |
+| Reaper | Soul Gauge | Shroud Gauge | - |
+| Viper | Rattling Coils | Serpent Offering | Reawakened timer |
+| Bard | Song timer | Soul Voice | - |
+| Machinist | Heat Gauge | Battery Gauge | - |
+| Dancer | Fourfold Feathers | Esprit | - |
+| Black Mage / Thaumaturge | Polyglot timer, in the colour of your element | Astral Soul | - |
+| Summoner / Arcanist | Ifrit, Titan or Garuda timer | Bahamut or Phoenix timer | - |
+| Red Mage | White Mana | Black Mana | Mana Stacks |
+| Pictomancer | Palette Gauge | Painted motif | - |
+| Beastmaster | Tactical Points | Pet Tactical Points | Natural Instinct |
+
+The layer stays dark on a job without that gauge. While FFXIV is running, the layer's help text in the [Mappings](mappings.md) tab describes the gauge of your current job.
 
 ## Effect Layer
 
