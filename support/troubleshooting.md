@@ -416,7 +416,7 @@ Open the [Mappings](../using-chromatics/mappings.md) tab and drag each LED into 
 
 <summary>My keyboard lights up in the wrong positions</summary>
 
-Chromatics defaults to a QWERTY layout. If yours is different, open **Settings → Appearance & Language → Keyboard Layout** and select **QWERTZ** or **AZERTY**. Chromatics remaps your existing layers for you automatically.
+Chromatics defaults to a QWERTY layout. If yours is different, open **Settings → Appearance & Language → Keyboard Layout** and select **QWERTZ** or **AZERTY**. If your **Highlight** or **Keybinds** layers use letters that move, Chromatics offers to update them. To check which light a key belongs to, use [Identify](../using-chromatics/mappings.md#finding-a-light-on-your-device) in the Mappings tab.
 
 </details>
 

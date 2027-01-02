@@ -69,7 +69,21 @@ Useful when you want, say, raid effects roaring across your keyboard but not you
 <tr><td><strong>W</strong></td><td><strong>Layer Mode</strong><br>Some layer types support different display modes - typically <em>Interpolate</em> or <em>Fade</em>. See <a href="#layer-modes">Layer modes</a> below.</td></tr>
 <tr><td><strong>X</strong></td><td><strong>Enable Bleeding</strong><br>Controls what happens when the layer has nothing to display. With bleeding <em>off</em>, empty areas are filled with the layer's negative colour (usually black). With bleeding <em>on</em>, empty areas become transparent so the layer below shows through. See <a href="#layer-bleeding">Layer bleeding</a> below.</td></tr>
 <tr><td><strong>Y</strong></td><td><strong>Copy Layers</strong><br>Copies every layer from one device to another. See <a href="#copying-layers-between-devices">Copying layers between devices</a> below.</td></tr>
+<tr><td><strong>Z</strong></td><td><strong>Identify</strong><br>Blinks a light on your real device, so you can find which one a key or button is. See <a href="#finding-a-light-on-your-device">Finding a light on your device</a> below.</td></tr>
 </tbody></table>
+
+## Finding a light on your device
+
+Use **Identify** to find out which light a key on the virtual device belongs to. This helps with devices whose buttons only have numbers, such as **Mouse24**.
+
+1. Select the device and click the target button. A coloured frame and a message show that Identify is on.
+2. Click a key. Its light blinks white on your device, on top of any layer or effect.
+3. Click another key to blink that one instead.
+4. Click the target button again to turn Identify off. Your lighting carries on as before.
+
+While Identify is on, clicking a key doesn't change your layers and you can't drag keys. Identify also turns off when you select another device, leave the Mappings tab, minimise Chromatics or close it to the tray.
+
+The button is grey if the device is disabled or not connected. If nothing blinks, check that the device's brightness and the [Global Brightness](settings.md#global-brightness) are above 0%.
 
 ## Unplugging devices
 
@@ -120,7 +134,7 @@ The layer fades every selected key between two colours as a single group. This w
 
 ## Keyboard layouts
 
-Chromatics supports **QWERTY**, **QWERTZ**, and **AZERTY** keyboards. The layout is set in **Settings → Appearance & Language → Keyboard Layout**. Changing it remaps your existing layers automatically so your mappings stay correct on the new layout - no need to rebuild anything.
+Chromatics supports **QWERTY**, **QWERTZ**, and **AZERTY** keyboards. The layout is set in **Settings → Appearance & Language → Keyboard Layout**. If you change it and have **Highlight** or **Keybinds** layers with letters that move, Chromatics asks if it should update them so the same letters stay lit. Other layers stay on the same keys.
 
 {% hint style="info" %}
 If you use a layout other than the one set here, your physical keys will light up in unexpected positions. Switch to the matching layout in Settings and Chromatics will realign everything.

@@ -83,7 +83,7 @@ Chromatics does not work with the Chinese or Korean version of FFXIV. You can us
 
 Tells Chromatics which physical layout your keyboard uses so key positions are correct. Options are **QWERTY**, **QWERTZ**, and **AZERTY**.
 
-Changing this setting remaps your existing layer key assignments automatically so you don't need to rebuild anything. The virtual keyboard in the Mappings tab also re-renders to match.
+If **Highlight** or **Keybinds** layers use letters that move, Chromatics asks if it should update them so the same letters stay lit. Other layers stay on the same keys. The virtual keyboard in the Mappings tab also re-renders to match.
 
 **Default:** QWERTY.
 

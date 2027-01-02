@@ -148,7 +148,7 @@ RGB.NET doesn't fully support single-zone or multi-zone-only keyboards. Use per-
 
 <summary>My keyboard is QWERTZ / AZERTY - will Chromatics work correctly?</summary>
 
-Yes. Open **Settings → Appearance & Language → Keyboard Layout** and choose **QWERTZ** or **AZERTY**. Chromatics remaps your existing layers for the new layout automatically - no rebuild required.
+Yes. Open **Settings → Appearance & Language → Keyboard Layout** and choose **QWERTZ** or **AZERTY**. If your **Highlight** or **Keybinds** layers use letters that move, Chromatics offers to update them.
 
 </details>
 
