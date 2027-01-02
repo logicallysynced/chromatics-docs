@@ -39,7 +39,7 @@ Tick every provider you actually own hardware for. You need to pick **at least o
 **Nanoleaf** panels, **EVision** keyboards and **Redragon** mice aren't in the Welcome wizard. You can turn them on later from **Settings → Device Providers**.
 {% endhint %}
 
-When you're happy, click **Continue**. Chromatics will save your choices and open the main window.
+When you're happy, click **Continue**. Chromatics will save your choices and open the main window. If you close the wizard instead, Chromatics closes too and shows the wizard again next time.
 
 ## Administrator permissions
 

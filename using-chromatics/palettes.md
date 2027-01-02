@@ -17,7 +17,7 @@ Every layer and effect in Chromatics pulls its colours from a named palette entr
 Chromatics has a lot of colours, so you can narrow the list down in two ways:
 
 * Pick a category in the **Filter** drop-down.
-* Type part of a name in the search box. It searches the category you picked, so choose **All** to search every colour.
+* Type part of a name in the search box. It searches the category you picked, so choose **All** to search every colour. If Chromatics is in another language, the search also finds the English names.
 
 | Category | Used for |
 | --- | --- |

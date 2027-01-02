@@ -45,7 +45,7 @@ Useful when you want, say, raid effects roaring across your keyboard but not you
 <tr><td><strong>D</strong></td><td><strong>Import Layers</strong><br>Load a layer file from your PC. This replaces the layers of every device in the file. Other devices keep theirs. Chromatics saves a backup of your current layers in its settings folder first. Chromatics 3 files (<code>.chromatics3</code>) are also accepted.</td></tr>
 <tr><td><strong>E</strong></td><td><strong>Export Layers</strong><br>Save your current layer setup to a file so you can back it up or share it.</td></tr>
 <tr><td><strong>F</strong></td><td><strong>Add Layer</strong><br>Adds a new dynamic layer directly above the base layer. Base and Effect layers cannot be added - they already exist by default.</td></tr>
-<tr><td><strong>G</strong></td><td><strong>Virtual Keyboard</strong><br>An on-screen representation of your keyboard. While editing a layer, click keys here to include or exclude them from the layer.</td></tr>
+<tr><td><strong>G</strong></td><td><strong>Virtual Keyboard</strong><br>An on-screen representation of your keyboard. While editing a layer, click keys here to include or exclude them from the layer. You can also move between keys with **Tab** and pick one with **Enter** or **Space**.</td></tr>
 <tr><td><strong>H</strong></td><td><strong>Device Brightness</strong><br>Controls the brightness of this device independently of the <a href="settings.md#global-brightness">Global Brightness</a> setting.</td></tr>
 <tr><td><strong>I</strong></td><td><strong>Layer ID</strong><br>A unique ID for each layer, which also shows its position in the stack. Higher IDs sit on top of lower ones.<br><br>You can drag and drop dynamic layers to change their order. The base and effect layers are always pinned at the bottom and top of the stack.</td></tr>
 <tr><td><strong>J</strong></td><td><strong>Layer Type</strong><br>Shows whether this row is a Base, Dynamic, or Effect layer.</td></tr>
@@ -115,7 +115,7 @@ Click it to open the **Copy layers between devices** dialog:
 * **Keyboards can only copy to other keyboards.** Chromatics uses a consistent keyboard layout across vendors, so an Esc key on a Razer board lands on the Esc key of a Logitech, Alienware, or Dynamic Lighting board automatically - no manual remapping needed for the standard ANSI 104.
 * **Everything else can cross device types.** You can copy a mouse setup onto a headset, a chassis onto a strip, etc. The default mapping matches LEDs by their ID where the destination has an exact match, and falls back to positional index match otherwise. Use the per-row override dropdown to nudge any LED that didn't land where you wanted.
 
-Any source LED that has no matching destination LED is shown without a destination dropdown selection. Those LEDs are skipped on copy - the summary line above the buttons tells you how many will be dropped before you confirm.
+Any source LED that has no matching destination LED shows **Not mapped**. Pick a destination for it, or leave it and it is skipped on copy - the summary line above the buttons tells you how many will be dropped before you confirm.
 
 ## Layer bleeding
 
