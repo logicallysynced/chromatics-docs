@@ -67,7 +67,7 @@ If your device still isn't detected, confirm it's supported by checking the [RGB
 <summary>My PlayStation controller isn't lighting up</summary>
 
 1. **Is PlayStation enabled?** Check **Settings → Device Providers → PlayStation**. You can connect the controller at any time while Chromatics is running.
-2. **Is anything else holding the controller?** Tools like **Steam Input**, **DS4Windows**, and **reWASD** can claim the controller in **exclusive mode**. While they have the device, Chromatics can't open it. Close the other tool, or disable its exclusive mode, then restart Chromatics.
+2. **Is anything else holding the controller?** Tools like **Steam Input**, **DS4Windows**, and **reWASD** can claim the controller in **exclusive mode**. While they have the device, Chromatics can't open it. Close the other tool, or disable its exclusive mode. Chromatics then connects to the controller by itself.
 3. **Try the other connection.** USB and Bluetooth are both supported. If one isn't being recognised, swap to the other to rule out a stuck connection.
 4. **Check the Console.** Chromatics logs whether each controller was opened or rejected, and why.
 
@@ -174,7 +174,7 @@ Chromatics captures the scene the controller was showing when it took over and r
 
 <summary>My Razer / Logitech device shows under Dynamic Lighting in Windows but not in Chromatics</summary>
 
-Open **Settings → Advanced** and check the **Allow Dynamic Lighting to control devices already covered by another Chromatics provider** toggle. When it's off (the default), Chromatics deliberately hides Dynamic Lighting entries for any device whose vendor provider (Razer, Logitech, ASUS, MSI, SteelSeries) is enabled, so the two providers don't fight for the same hardware. Turn the toggle on if you want Dynamic Lighting to also adopt those devices.
+Open **Settings → Advanced** and check the **Dynamic Lighting: Allow control of devices already covered by another Chromatics provider** toggle. When it's off (the default), Chromatics deliberately hides Dynamic Lighting entries for any device whose vendor provider (Razer, Logitech, ASUS, MSI, SteelSeries) is enabled, so the two providers don't fight for the same hardware. Turn the toggle on if you want Dynamic Lighting to also adopt those devices.
 
 If you'd rather Dynamic Lighting take exclusive control of a specific device, disable that device's vendor provider in **Settings → Device Providers** instead.
 
@@ -184,7 +184,7 @@ If you'd rather Dynamic Lighting take exclusive control of a specific device, di
 
 <summary>Dynamic Lighting devices flicker when both the vendor provider and Dynamic Lighting are enabled</summary>
 
-Both providers are writing to the same physical device every frame. Open **Settings → Advanced**, turn off **Allow Dynamic Lighting to control devices already covered by another Chromatics provider**. Dynamic Lighting lets go of those devices right away and the vendor provider keeps control of them.
+Both providers are writing to the same physical device every frame. Open **Settings → Advanced**, turn off **Dynamic Lighting: Allow control of devices already covered by another Chromatics provider**. Dynamic Lighting lets go of those devices right away and the vendor provider keeps control of them.
 
 </details>
 
@@ -386,9 +386,9 @@ Open the [Mappings](../using-chromatics/mappings.md) tab and drag each LED into 
 
 **Is the layer set up correctly?** On the [Mappings](../using-chromatics/mappings.md) tab, make sure:
 
-* The layer is enabled (the toggle in column **J**).
-* The layer type matches what you expect (column **I**).
-* The layer has keys assigned (the layer editor, columns **O**-**R**).
+* The layer is enabled (toggle **L** in the [first picture](../using-chromatics/mappings.md#the-mappings-screen)).
+* The layer type matches what you expect (list **K**).
+* The layer has keys assigned (click the pencil, **Q** in the second picture, to see and change them).
 * A higher-up layer isn't painting over it - toggle layers off one at a time to narrow it down.
 
 </details>

@@ -45,7 +45,7 @@ Chromatics stores all of its configuration in your Windows user profile, not nex
 %AppData%\Chromatics\
 ```
 
-You can paste that path into the Windows Explorer address bar to jump straight there. Inside you will find four files:
+You can paste that path into the Windows Explorer address bar to jump straight there. Inside you will find these files:
 
 | File | What it stores |
 | --- | --- |
@@ -53,6 +53,9 @@ You can paste that path into the Windows Explorer address bar to jump straight t
 | `palette.chromatics4` | Your custom colour palettes. |
 | `effects.chromatics4` | Your Effects tab toggles. |
 | `settings.chromatics4` | General and advanced app settings. |
+| `devices.chromatics4` | Which saved layers belong to which device. |
+
+If an update has to change your saved files, Chromatics first copies them to a `backup_` folder with the date in its name.
 
 This folder is the right one to back up if you want to move Chromatics to another PC.
 
@@ -62,7 +65,7 @@ Chromatics 4 stores your settings in a new location on your computer, and **your
 
 **To bring your layer mappings across:**
 1. Find your old `layers.chromatics3` file. It will be in the same folder you had Chromatics 3 installed in.
-2. Open Chromatics 4 and go to the **Mapping** tab.
+2. Open Chromatics 4 and go to the **Mappings** tab.
 3. Click **Import** and select your `layers.chromatics3` file.
 
 **To bring your colour palette across:**

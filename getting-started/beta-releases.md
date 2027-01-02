@@ -17,7 +17,7 @@ Beta releases contain the latest features, fixes, and performance improvements, 
 * You'll occasionally hit bugs that aren't in the stable release.
 * Your feedback directly shapes what ships to everyone else.
 
-Your settings, layers, and palettes are safe across beta builds - they use the same format as the stable release.
+Beta builds keep your settings, layers, and palettes. If a beta has to change those files, Chromatics saves a copy in `%AppData%\Chromatics\` first. Export your layers before you opt in if you plan to go back to an older version.
 
 ## Opting in
 

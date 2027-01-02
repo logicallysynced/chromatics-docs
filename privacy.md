@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated:** 17 May 2026
+**Last updated:** 2 January 2027
 
 Chromatics is a free, open-source companion app for Final Fantasy XIV. This page explains exactly what Chromatics reads, what it stores, what it sends, and how to opt out of any of it.
 
@@ -24,6 +24,7 @@ Chromatics keeps all of its configuration in `%AppData%\Chromatics\` on your loc
 * `palette.chromatics4` - your colour palettes.
 * `effects.chromatics4` - your Effects tab toggles.
 * `settings.chromatics4` - general and advanced settings, including any Philips Hue bridge credentials and adopted-device lists for LIFX and Yeelight.
+* `devices.chromatics4` - which saved layers belong to which device. It can hold device names, serial numbers and network addresses.
 
 These files live on your computer only. We don't sync them, upload them, or have any access to them.
 

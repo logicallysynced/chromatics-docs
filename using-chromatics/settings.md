@@ -39,7 +39,7 @@ When on, launching Chromatics sends it straight to the system tray without ever 
 
 ### Check for updates on startup
 
-Lets Chromatics check for new releases automatically when it starts. New versions download and install in the background, with a quick restart at the end.
+Lets Chromatics check for new releases automatically when it starts. If there is a new version, it asks before it installs it. See [Updating Chromatics](../getting-started/running-chromatics.md#updating-chromatics).
 
 **Default:** Enabled.
 
@@ -128,6 +128,7 @@ Supported providers:
 * LIFX - runs a network discovery and asks you which devices to control.
 * QMK (Beta) - custom keyboards running QMK firmware with Raw HID enabled.
 * Yeelight (Beta) - Yeelight bulbs, light strips, and lamps over the local LAN.
+* Nanoleaf (Beta) - Nanoleaf panel controllers, paired one at a time.
 * Alienware (Beta) - AlienFX hardware on Alienware and Dell G-series machines.
 * Dynamic Lighting (Beta) - any Razer / Logitech G LIGHTSYNC / ASUS ROG / HyperX / MSI / SteelSeries / HP / Omen device Windows exposes via the Dynamic Lighting standard.
 * Redragon (Beta) - Redragon RGB mice on the OpenRGB HID protocol family.
@@ -277,7 +278,7 @@ On first enable, Chromatics shows a setup walkthrough explaining how to make Chr
 **After resetting Chromatics** (Settings → Reset), background Dynamic Lighting needs two launches to come back. The first launch after a reset re-registers Chromatics with Windows but the running process can't pick up the new identity, so background lighting stays off and only foreground writes work. Background control activates on the second launch. Foreground lighting is unaffected on either launch.
 {% endhint %}
 
-**Conflict handling.** If you have a Razer keyboard that's already controlled by the Chromatics Razer provider AND it shows up under Dynamic Lighting, both providers would otherwise race for the device every frame and the lighting could flicker. By default, Dynamic Lighting skips devices whose vendor provider is enabled, and takes them over as soon as you turn that provider off. To let Dynamic Lighting control them anyway, go to **Settings → Advanced** and turn on **Allow Dynamic Lighting to control devices already covered by another Chromatics provider**.
+**Conflict handling.** If you have a Razer keyboard that's already controlled by the Chromatics Razer provider AND it shows up under Dynamic Lighting, both providers would otherwise race for the device every frame and the lighting could flicker. By default, Dynamic Lighting skips devices whose vendor provider is enabled, and takes them over as soon as you turn that provider off. To let Dynamic Lighting control them anyway, go to **Settings → Advanced** and turn on **Dynamic Lighting: Allow control of devices already covered by another Chromatics provider**.
 
 If Windows enumerates zero Dynamic Lighting devices on enable (no compatible hardware, or every device is hidden by the conservative conflict-handling above), Chromatics flips the toggle back off and surfaces a dialog explaining what to check.
 

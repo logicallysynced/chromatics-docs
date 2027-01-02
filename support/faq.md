@@ -69,6 +69,7 @@ Supported vendors:
 * LIFX - bulbs, multi-zone strips, and matrix devices
 * QMK (Beta) - custom keyboards running QMK firmware with Raw HID enabled
 * Yeelight (Beta) - bulbs, light strips, and lamps over the local LAN
+* Nanoleaf (Beta) - OpenAPI panel controllers (Shapes, Canvas, Elements, Lines, Aurora)
 * Alienware (Beta) - AlienFX hardware on Alienware and Dell G-series machines
 * Dynamic Lighting (Beta) - any device Windows exposes via the Dynamic Lighting standard (Razer, Logitech G LIGHTSYNC, ASUS ROG, HyperX, MSI, SteelSeries, HP, Omen)
 * Redragon (Beta) - Redragon RGB mice on the OpenRGB HID protocol family (13 mice across the M711 / M715 / M716 / M602 / M801 / M808 / M810 / M908 / M987 / M719 / M990 / M709 / M721-Pro lineups)

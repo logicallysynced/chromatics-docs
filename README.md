@@ -52,7 +52,7 @@ QWERTZ and AZERTY layouts are now fully supported. Keys you press and keys that 
 The **Audio Visualizer** turns your keyboard into a real-time spectrum analyser driven by the game's audio output. The **Screen Capture (Beta)** samples colours from the game window and spreads them ambience-style across your devices.
 
 **More devices supported**\
-**OpenRGB** is now supported, which means Chromatics can control a huge range of devices that weren't possible before. **Philips Hue (Beta)** is also supported for the first time.
+**OpenRGB** is now supported, which means Chromatics can control a huge range of devices that weren't possible before. **Philips Hue** is also supported for the first time.
 
 **A lot of long-standing bugs are gone**\
 Layer settings getting lost after a session, lighting stopping after FFXIV connects, the Enmity Tracker showing the wrong colour, crashes on exit - all fixed.
@@ -75,8 +75,8 @@ Chromatics uses [RGB.NET](https://github.com/DarthAffe/RGB.NET) to talk to your 
 * Wooting
 * **OpenRGB** - any device exposed through an OpenRGB server
 * **Philips Hue** - Hue bridges and compatible bulbs
-* **PlayStation (Beta)** - DualShock 4 and DualSense controllers over USB or Bluetooth, including the lightbar and player-indicator LEDs
-* **LIFX (Beta)** - bulbs, multi-zone strips (Z, Beam, String, Neon) and matrix devices (Tile, Candle Color) on your local network
+* **PlayStation** - DualShock 4 and DualSense controllers over USB or Bluetooth, including the lightbar and player-indicator LEDs
+* **LIFX** - bulbs, multi-zone strips (Z, Beam, String, Neon) and matrix devices (Tile, Candle Color) on your local network
 * **Yeelight (Beta)** - bulbs, light strips, and lamps on your local network
 * **Nanoleaf (Beta)** - OpenAPI panel controllers (Shapes, Canvas, Elements, Lines, Aurora), lit per-panel at their real positions
 * **Windows Dynamic Lighting (Beta)** - any Razer, Logitech G LIGHTSYNC, ASUS ROG, HyperX, MSI, SteelSeries, HP, or Omen device Windows exposes via the Dynamic Lighting standard (Windows 11+)
