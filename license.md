@@ -20,7 +20,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 Chromatics uses open source libraries that have their own licences. Most are under the MIT licence. RGB.NET, which controls the devices, is under the GNU LGPL 2.1.
 
-The file `THIRD-PARTY-NOTICES.txt` in the Chromatics folder lists every library with its licence and where to find its source code.
+The file `THIRD-PARTY-NOTICES.md` in the Chromatics folder lists every library with its licence and where to find its source code.
 
 ***
 
