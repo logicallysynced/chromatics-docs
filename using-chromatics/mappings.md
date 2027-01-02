@@ -79,7 +79,7 @@ Use **Identify** to find out which light a key on the virtual device belongs to.
 1. Select the device and click the target button. A coloured frame and a message show that Identify is on.
 2. Click a key. Its light blinks white on your device, on top of any layer or effect.
 3. Click another key to blink that one instead.
-4. Click the target button again to turn Identify off. Your lighting carries on as before.
+4. Click the blinking key or the target button again to turn Identify off. Your lighting carries on as before.
 
 While Identify is on, clicking a key doesn't change your layers and you can't drag keys. Identify also turns off when you select another device, leave the Mappings tab, minimise Chromatics or close it to the tray.
 
