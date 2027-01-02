@@ -115,7 +115,7 @@ Translation: if your bedside lamp was a warm 2700K white before Chromatics took 
 
 <summary>What happens if a smart light is off or loses power?</summary>
 
-Chromatics looks for it again about every 30 seconds while it's running. Once the light has power and is back on your network, it gets its Chromatics colour again. This works for LIFX, Hue, Yeelight and Nanoleaf, and you don't need to turn the provider off and on.
+Chromatics looks for it again by itself while it's running, usually within 30 seconds. For a LIFX light that got a new address, this can take up to 5 minutes. Once the light has power and is back on your network, it gets its Chromatics colour again. This works for LIFX, Hue, Yeelight and Nanoleaf, and you don't need to turn the provider off and on.
 
 </details>
 
