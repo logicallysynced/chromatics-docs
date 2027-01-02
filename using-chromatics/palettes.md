@@ -12,14 +12,17 @@ The **Palette** tab is where you customise the colours Chromatics uses for every
 
 Every layer and effect in Chromatics pulls its colours from a named palette entry. Editing a palette colour instantly changes every effect that uses it.
 
-## Filtering by category
+## Finding a colour
 
-Chromatics has a lot of colours, so the category drop-down lets you narrow the list down to what you're working on.
+Chromatics has a lot of colours, so you can narrow the list down in two ways:
+
+* Pick a category in the **Filter** drop-down.
+* Type part of a name in the search box. It searches the category you picked, so choose **All** to search every colour.
 
 | Category | Used for |
 | --- | --- |
 | **All** | Every palette entry. |
-| **Chromatics** | Static Base layers, cutscene animations, startup animations, and other core visuals. |
+| **Chromatics** | Static Base layers, cutscene animations, startup animations, the [Identify](mappings.md#finding-a-light-on-your-device) blink, and other core visuals. |
 | **Player Stats** | HP, MP, GP, CP, and Experience trackers. |
 | **Abilities** | Your own castbar effects. |
 | **Enmity / Aggro** | Enmity tracker stages. |
@@ -45,7 +48,7 @@ Chromatics applies your change immediately. There's no save button.
 
 ## Importing and exporting palettes
 
-Use the two buttons to the right of the category drop-down to import or export your palette.
+Use the two buttons below the list to import or export your palette.
 
 * **Export** saves your current palette to a file on your PC.
 * **Import** loads a palette file, replacing your current one. Both `.chromatics4` and older `.chromatics3` palette files are accepted.
@@ -56,4 +59,6 @@ Have a palette you love? Share it with other Chromatics users in our [Discord](h
 
 ## Resetting a palette
 
-If you want to undo your changes, the easiest path is to re-import the default palette file (available from Discord or your original installation). A full factory reset is also available in [Settings → Advanced → Reset Chromatics](settings.md#reset-chromatics), which clears all customisation and starts fresh.
+To undo your changes to one colour, select it and click **Restore Default** below the list.
+
+To undo all your changes, re-import the default palette file (available from Discord or your original installation). A full factory reset is also available in [Settings → Advanced → Reset Chromatics](settings.md#reset-chromatics), which clears all customisation and starts fresh.

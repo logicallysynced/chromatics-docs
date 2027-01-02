@@ -77,11 +77,13 @@ Useful when you want, say, raid effects roaring across your keyboard but not you
 Use **Identify** to find out which light a key on the virtual device belongs to. This helps with devices whose buttons only have numbers, such as **Custom4**.
 
 1. Select the device and click the target button. A coloured frame and a message show that Identify is on.
-2. Click a key. Its light blinks white on your device, on top of any layer or effect.
+2. Click a key. Its light blinks on your device, on top of any layer or effect.
 3. Click another key to blink that one instead, or click the blinking key again to stop it.
 4. Click the target button again to turn Identify off. Your lighting carries on as before.
 
 While Identify is on, clicking a key doesn't change your layers and you can't drag keys. Identify also turns off when you select another device, leave the Mappings tab, minimise Chromatics or close it to the tray.
+
+The light blinks white. To use another colour, change **Identify Flash Color** under **Chromatics** in the [Palette](palettes.md) tab.
 
 The button is grey if the device is disabled or not connected. If nothing blinks, check that the device's brightness and the [Global Brightness](settings.md#global-brightness) are above 0%.
 
