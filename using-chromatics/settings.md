@@ -257,7 +257,7 @@ Chromatics talks to AlienFX hardware directly via HID. There's no Dell driver to
 **Quit Alienware Command Center first.** AWCC holds the AlienFX HID interface exclusively. While it's running, Chromatics can't open your AlienFX hardware. Right-click the AWCC icon in the system tray and choose **Exit** before enabling the Chromatics provider. The Console will tell you specifically when AWCC is the blocker.
 {% endhint %}
 
-**Per-key keymaps:** Alienware doesn't publish a per-board key-index map for AW510K / AW920K-class boards. Chromatics ships a default ANSI 104 layout that matches most matrix-scan orders, but the firmware on your specific keyboard may enumerate keys in a different order. If your effects light the wrong physical keys, drag them into position via the [Mappings](mappings.md) tab. The mapping persists across restarts.
+**Per-key keymaps:** Chromatics knows the keys of the AW510K, the AW410K and these laptops: Area-51m, m15 R3 / R4, m16, m17 R3 / R4 / R5, m18, x15, x17 and Dell G16 7630. On other keyboards, such as the AW920K and AW768, it has to guess. If the wrong keys light up, drag them into position in the [Mappings](mappings.md) tab. Chromatics remembers them.
 
 ### Windows Dynamic Lighting (Beta)
 
